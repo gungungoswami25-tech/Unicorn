@@ -1,0 +1,54 @@
+body {
+    background-image: url(https://i.pinimg.com/1200x/ad/64/99/ad6499d9f5821eb462c40ef25c1bd57c.jpg);
+    background-repeat: no-repeat;
+background-size: cover;
+
+
+}
+header{
+
+text-align: center;
+font-weight: bold;
+
+}
+
+
+
+
+img{
+    
+width: 180px;
+height: 200px;
+
+}
+
+.card{
+    background-color: rgb(165, 193, 240);
+    margin: 10px;
+
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.recipes{
+    display: flex;
+    /* justify-content: center; */
+    /* align-content: center; */
+
+
+
+}
+.card{
+    justify-items: center;
+    align-content: center;
+    padding: 2%;
+    border-radius: 10px;
+    
+}
+.card:hover{
+    transition:  0.3s ease;
+    transform: scale(1.05);
+
+}
+.head{
+    text-align: center;
+}
